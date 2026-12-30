@@ -45,12 +45,12 @@ export const experience = [
   {
     role: "Software Engineering Intern",
     company: "PixScrib (Gaming Platform Startup)",
-    period: "Apr 2026 — Present",
+    period: "Apr 2026 — Oct 2026",
     points: [
       "Developed backend features, resolved production issues, and contributed to platform maintenance.",
       "Implemented GitHub webhook integrations for automated development and deployment workflows.",
       "Automated deployment workflows, improving release consistency and reducing manual effort.",
-      "Supported monitoring, troubleshooting, and production operations to improve reliability.",
+      "Migrated three services to a Dockerized monorepo, implementing GitHub Actions, quality gates, TLS, WAF hardening, and migrating 2,668 media assets to self-hosted storage.",
       "Use AI coding agents (e.g. OpenCode) in daily development to accelerate implementation and reduce toil.",
     ],
   },
