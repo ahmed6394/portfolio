@@ -32,7 +32,7 @@ export const NAV_PAGES = [
 
 export const about = {
   intro:
-    "Cloud and DevOps-focused Software Engineer with hands-on experience in AWS, Kubernetes, Terraform, Docker, and CI/CD automation. Currently working remotely as a Software Engineering Intern at PixScrib, contributing to deployment automation and production support. I moved from electrical engineering into cloud engineering — and that systems thinking is my edge: I treat infrastructure like a circuit, where every component must be reliable, observable, and designed to fail safely. I build with AI where it helps — agents and LLM tooling to write IaC, wire up CI/CD, and triage production faster — always behind the same review gates.",
+    "Cloud and DevOps-focused Software Engineer with hands-on experience in AWS, Kubernetes, Terraform, Docker, and CI/CD automation. I previously worked as a Software Engineering Intern(Remote) at PixScrib, contributing to deployment automation and production support. I moved from electrical engineering into cloud engineering — and that systems thinking is my edge: I treat infrastructure like a circuit, where every component must be reliable, observable, and designed to fail safely. I build with AI where it helps — agents and LLM tooling to write IaC, wire up CI/CD, and triage production faster — always behind the same review gates.",
   highlights: [
     { label: "Location", value: "Heilbronn, Germany" },
     { label: "Status", value: "Open to Cloud / DevOps / Platform roles" },
